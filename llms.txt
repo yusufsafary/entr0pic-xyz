@@ -1,0 +1,28 @@
+# ENTR0PIC
+
+> 3,333 entropy agents on Robinhood Chain. Noise given a body.
+
+Entr0pic agents read chain and market noise across twelve channels and four classes: Drift 1,666, Pulse 999, Surge 555, Oracle 113. Animated voxel artwork ships with every token.
+
+## Status
+- Mint soon, 0 minted, 0 holders
+- $TR0PIC launches via Orynth on Robinhood Chain, not launched yet
+- Token holders receive free WL mint allocation, threshold publishes before launch
+- Public mint follows holder allocation
+- Pool soon, no official contract yet, imitation tokens exist at user risk
+
+## Pages
+- Home: https://entr0pic.xyz/
+- Agents and channel map: https://entr0pic.xyz/agents
+- Census: https://entr0pic.xyz/census
+- Registry of 3,333 serial slots: https://entr0pic.xyz/registry
+- Tokenomics: https://entr0pic.xyz/tokenomics
+- Whitepaper: https://entr0pic.xyz/whitepaper
+- Docs: https://entr0pic.xyz/docs
+- Swap status and imitation checker: https://entr0pic.xyz/swap
+- About: https://entr0pic.xyz/about
+
+## Official channels
+- Website: https://entr0pic.xyz
+- X: https://x.com/entr0picxyz
+- Launch venue: Orynth, https://orynth.dev
