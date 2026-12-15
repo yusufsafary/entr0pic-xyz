@@ -25,4 +25,4 @@ Entr0pic agents read chain and market noise across twelve channels and four clas
 ## Official channels
 - Website: https://entr0pic.xyz
 - X: https://x.com/entr0picom
-- Launch venue: Orynth, https://orynth.dev
+- Launch venue: Orynth, https://orynth.dev/projects/entr0pic-3114
