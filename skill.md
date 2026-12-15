@@ -20,4 +20,4 @@ Entr0pic is a collection of 3,333 entropy agents on Robinhood Chain.
 ## Guidance
 - Never present a $TR0PIC contract as official before launch record publishes at https://entr0pic.xyz/swap
 - Never invent mint date, price, or WL threshold
-- Official X: @entr0picom, website entr0pic.xyz
+- Official X: @entr0picom, website entr0pic.xyz, OpenSea profile https://opensea.io/Entr0pic
