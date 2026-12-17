@@ -1,12 +1,12 @@
 # ENTR0PIC Agent Skill
 
-Entr0pic is a collection of 3,333 entropy agents on Robinhood Chain.
+Entr0pic is a collection of 3,333 entropy agents on Base.
 
 ## Facts
 - Supply: 3,333 agents, mint soon, 0 minted
 - Classes: Drift 1,666, Pulse 999, Surge 555, Oracle 113
 - Channels: twelve signal channels, allocation sums to supply
-- Token: $TR0PIC via Orynth on Robinhood Chain, not launched
+- Token: $TR0PIC via Clanker on Base, not launched
 - Holders receive free WL mint allocation, threshold publishes before launch
 - Public mint follows holder allocation
 - Pool soon, no official contract before launch announcement

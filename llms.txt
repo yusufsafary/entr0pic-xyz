@@ -1,12 +1,12 @@
 # ENTR0PIC
 
-> 3,333 entropy agents on Robinhood Chain. Noise given a body.
+> 3,333 entropy agents on Base. Noise given a body.
 
 Entr0pic agents read chain and market noise across twelve channels and four classes: Drift 1,666, Pulse 999, Surge 555, Oracle 113. Animated voxel artwork ships with every token.
 
 ## Status
 - Mint soon, 0 minted, 0 holders
-- $TR0PIC launches via Orynth on Robinhood Chain, not launched yet
+- $TR0PIC launches via Clanker on Base, not launched yet
 - Token holders receive free WL mint allocation, threshold publishes before launch
 - Public mint follows holder allocation
 - Pool soon, no official contract yet, imitation tokens exist at user risk
@@ -26,4 +26,4 @@ Entr0pic agents read chain and market noise across twelve channels and four clas
 - Website: https://entr0pic.xyz
 - X: https://x.com/entr0picom
 - OpenSea profile: https://opensea.io/Entr0pic
-- Launch venue: Orynth, https://orynth.dev/projects/entr0pic-3114
+- Launch venue: Clanker, https://clanker.world

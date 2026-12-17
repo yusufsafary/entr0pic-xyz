@@ -125,7 +125,7 @@ if(swapForm){
   var v=document.getElementById('swapInput').value.trim();
   var out=document.getElementById('swapOut');
   if(!/^0x[0-9a-fA-F]{40}$/.test(v)){out.innerHTML='<span class="tag">Invalid address</span><h3>Check format</h3><p>Enter a full contract address beginning 0x.</p>';return;}
-  out.innerHTML='<span class="tag">Pool soon</span><h3>Not official $TR0PIC</h3><p>No official pool exists yet. Any token using $TR0PIC name today is imitation. Official contract publishes here and via Orynth at launch.</p>';
+  out.innerHTML='<span class="tag">Pool soon</span><h3>Not official $TR0PIC</h3><p>No official pool exists yet. Any token using $TR0PIC name today is imitation. Official contract publishes here and via Clanker at launch.</p>';
  });
 }
 })();
