@@ -83,10 +83,10 @@ if(regGrid){
  var all=[];
  for(var i=1;i<=3333;i++){all.push(agentFromSeed(hash('entr0pic-'+i)));}
  all.forEach(function(a,idx){a.serial=idx+1;a.ch=channelForSerial(idx+1);});
- var voxColors=['#245c26','#3d8a35','#79b83a','#c8ff1e','#17351a','#ff4a2d','#ece4cf'];
+ var voxColors=['#4c1d95','#6d28d9','#2563eb','#2f5bff','#1e1b4b','#9333ea','#e8ebff'];
  function vox(a){
   var r=rng(hash('vox-'+a.serial)),cells='';
-  for(var j=0;j<18;j++){var c=r()<.42?voxColors[Math.floor(r()*voxColors.length)]:'#ece4cf';cells+='<i style="background:'+c+'"></i>';}
+  for(var j=0;j<18;j++){var c=r()<.42?voxColors[Math.floor(r()*voxColors.length)]:'#e8ebff';cells+='<i style="background:'+c+'"></i>';}
   return '<div class="vox" aria-hidden="true">'+cells+'</div>';
  }
  function render(){
